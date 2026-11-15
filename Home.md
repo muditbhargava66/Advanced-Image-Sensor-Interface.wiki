@@ -1,10 +1,17 @@
 # Advanced Image Sensor Interface
 
-A Python simulation framework for multi-protocol camera interfaces (MIPI CSI-2, CoaXPress, GigE Vision, USB3 Vision), with image processing, multi-sensor synchronization, and camera calibration.
+A Python simulation framework for multi-protocol camera interfaces (MIPI CSI-2,
+CoaXPress, GigE Vision, USB3 Vision), with image processing, multi-sensor
+synchronization, and camera calibration.
 
-**Version 4.0.0** adds real AES-GCM authenticated encryption (optional `[security]` extra), an explicit `FrameCodec`/`FramePipeline` capture-to-processing path with unpacked 8/10/12/14/16/20-bit frame storage, fail-closed integrity verification, measured protocol lifecycle metrics, and stricter processing format validation.
+**Version 4.0.0** adds real AES-GCM authenticated encryption (optional
+`[security]` extra), an explicit `FrameCodec`/`FramePipeline` capture-to-processing
+path with unpacked 8/10/12/14/16/20-bit frame storage, fail-closed integrity
+verification, measured protocol lifecycle metrics, and stricter processing
+format validation.
 
-This is a simulation framework for algorithm development and testing, not a hardware driver. Protocol drivers, RoCE, and CRC/FEC envelopes are simulations.
+This is a simulation framework for algorithm development and testing, not a
+hardware driver. Protocol drivers, RoCE, and CRC/FEC envelopes are simulations.
 
 ## Start Here
 
